@@ -1,0 +1,35 @@
+{
+  "raw_file": "data\\smoke.jsonl",
+  "models": [
+    "qwen2.5:1.5b"
+  ],
+  "runs": 12,
+  "tasks": 6,
+  "pass": 4,
+  "fail": 8,
+  "pass_rate": 0.3333,
+  "kept_after_dedupe": 4,
+  "duplicates_removed": 0,
+  "request_errors": 0,
+  "verdict_changed_on_rescore": 0,
+  "format_fail_but_gold_number_in_text": 5,
+  "fail_reasons": {
+    "answer_not_last_line": 3,
+    "wrong_answer": 2,
+    "no_answer_line": 2,
+    "not_integer": 1
+  },
+  "tasks_with_any_pass": 3,
+  "tasks_mixed_pass_fail": 2,
+  "tasks_all_pass": 1,
+  "tasks_all_fail": 3,
+  "pass_by_level": {
+    "L1": "2/4",
+    "L2": "1/4",
+    "L3": "1/4"
+  },
+  "pass_by_template": {
+    "hop_but": "2/6",
+    "mua_sam": "2/6"
+  }
+}
